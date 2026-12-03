@@ -27,3 +27,4 @@ C:\SPT 4.1\MOD_DEV\WTT-Legends\WTT-Legends\obj\Debug\WTT-Legends.dll
 C:\SPT 4.1\MOD_DEV\WTT-Legends\WTT-Legends\obj\Debug\refint\WTT-Legends.dll
 C:\SPT 4.1\MOD_DEV\WTT-Legends\WTT-Legends\obj\Debug\WTT-Legends.pdb
 C:\SPT 4.1\MOD_DEV\WTT-Legends\WTT-Legends\obj\Debug\ref\WTT-Legends.dll
+C:\SPT 4.1\MOD_DEV\WTT-Legends\WTT-Legends\bin\Debug\-1.0.1\Resources\db\CustomItems\Benelli_M4.json

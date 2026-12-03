@@ -15,19 +15,45 @@ namespace WTTLegends.Helpers
         // ReSharper disable IdentifierTypo
         //snipers
         private const string L115A3= "6b070da47d0e825f4a7e71b7";
-
         
         //rifles 
         private const string HOWA_TYPE_64 = "67f757e26cf3bc1bfc968982";
+        
+        //rifles 
+        private const string BENELLI_M4 = "6b0c81f0d37457785ac9bfaa";
         
         public void ModifyQuests()
         {
             var quests = templateTable.Quests;
             
-
+            // // Punisher Part 4 (59ca264786f77445a80ed044)
+            questHelper.AddWeaponsToKillCondition(quests, "59ca264786f77445a80ed044", [
+                BENELLI_M4
+            ]);
+            
             // District Patrol (64e7b9bffd30422ed03dad38)
             questHelper.AddWeaponsToKillCondition(quests, "64e7b9bffd30422ed03dad38", [
                 HOWA_TYPE_64
+            ]);
+            
+            // // Silent Caliber (5c0bc91486f7746ab41857a2)
+            questHelper.AddWeaponsToKillCondition(quests, "5c0bc91486f7746ab41857a2", [
+                BENELLI_M4
+            ]);
+            //
+            // // Setup (5c1234c286f77406fa13baeb)
+            questHelper.AddWeaponsToKillCondition(quests, "5c1234c286f77406fa13baeb", [
+                BENELLI_M4
+            ]);
+            
+            // // Spa Tour Part 1 (5a03153686f77442d90e2171)
+            questHelper.AddWeaponsToKillCondition(quests, "5a03153686f77442d90e2171", [
+                BENELLI_M4
+            ]);
+            
+            //             // // Claustrophobia (669fa3979b0ce3feae01a130)
+            questHelper.AddWeaponsToKillCondition(quests, "669fa3979b0ce3feae01a130", [
+                BENELLI_M4
             ]);
             
             // Connections Up North (6764174c86addd02bc033d68)

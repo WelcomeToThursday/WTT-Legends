@@ -433,9 +433,9 @@
       {
         "Level2": 175,
         "Level3": 400,
-        "Name": "ORSIS 12.7",
+        "Name": "AI AWM .338",
         "Templates": [
-          "6ab8f27ddc833ad3514d65d0"
+          "6b070da47d0e825f4a7e71b7"
         ]
       }
     ]
@@ -988,7 +988,7 @@
     "CoolFactor": 0.94,
     "HeatFactor": 1.05,
     "Velocity": 5.6,
-    "ExtraSizeLeft": 2,
+    "ExtraSizeLeft": 3,
     "Height": 1,
     "Width": 4
     },
@@ -1126,7 +1126,7 @@
     "CoolFactor": 0.94,
     "HeatFactor": 1.05,
     "Velocity": 5.6,
-    "ExtraSizeLeft": 2,
+    "ExtraSizeLeft": 3,
     "Height": 1,
     "Width": 4
     },
