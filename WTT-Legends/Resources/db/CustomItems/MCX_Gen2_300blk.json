@@ -817,8 +817,9 @@
       "HeatFactor": 1.08,
       "CoolFactor": 1.09,
       "Width": 2,
-      "ExtraSizeLeft": 1,
-      "DeviationMax": 19
+      "ExtraSizeLeft": 2,
+      "DeviationMax": 19,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -953,8 +954,9 @@
       "HeatFactor": 1.04,
       "CoolFactor": 1.05,
       "Width": 2,
-      "ExtraSizeLeft": 1,
-      "DeviationMax": 19
+      "ExtraSizeLeft": 2,
+      "DeviationMax": 19,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -1090,7 +1092,8 @@
       "CoolFactor": 1.04,
       "Width": 2,
       "ExtraSizeLeft": 2,
-      "DeviationMax": 19
+      "DeviationMax": 19,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -1226,7 +1229,8 @@
       "CoolFactor": 1.03,
       "Width": 2,
       "ExtraSizeLeft": 2,
-      "DeviationMax": 19
+      "DeviationMax": 19,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -1362,7 +1366,8 @@
       "CoolFactor": 0.99,
       "Width": 3,
       "ExtraSizeLeft": 3,
-      "DeviationMax": 19
+      "DeviationMax": 19,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -1602,7 +1607,8 @@
       "HeatFactor": 0.955,
       "CoolFactor": 1.08,
       "Width": 3,
-      "ExtraSizeLeft": 2
+      "ExtraSizeLeft": 3,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -1800,8 +1806,9 @@
       "Recoil": -1,
       "HeatFactor": 0.965,
       "CoolFactor": 1.055,
-      "Width": 2,
-      "ExtraSizeLeft": 1
+      "Width": 3,
+      "ExtraSizeLeft": 2,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -2000,7 +2007,8 @@
       "HeatFactor": 0.975,
       "CoolFactor": 1.04,
       "Width": 2,
-      "ExtraSizeLeft": 1
+      "ExtraSizeLeft": 2,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -2199,7 +2207,8 @@
       "HeatFactor": 0.97,
       "CoolFactor": 1.05,
       "Width": 2,
-      "ExtraSizeLeft": 1
+      "ExtraSizeLeft": 2,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -2398,7 +2407,8 @@
       "HeatFactor": 0.98,
       "CoolFactor": 1.025,
       "Width": 2,
-      "ExtraSizeLeft": 0
+      "ExtraSizeLeft": 1,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -2618,7 +2628,8 @@
       "HeatFactor": 0.955,
       "CoolFactor": 1.08,
       "Width": 3,
-      "ExtraSizeLeft": 2
+      "ExtraSizeLeft": 3,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -2816,8 +2827,9 @@
       "Recoil": -1,
       "HeatFactor": 0.965,
       "CoolFactor": 1.055,
-      "Width": 2,
-      "ExtraSizeLeft": 1
+      "Width": 3,
+      "ExtraSizeLeft": 2,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -3016,7 +3028,8 @@
       "HeatFactor": 0.975,
       "CoolFactor": 1.04,
       "Width": 2,
-      "ExtraSizeLeft": 1
+      "ExtraSizeLeft": 2,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
@@ -3215,7 +3228,8 @@
       "HeatFactor": 0.98,
       "CoolFactor": 1.025,
       "Width": 2,
-      "ExtraSizeLeft": 0
+      "ExtraSizeLeft": 1,
+      "ExtraSizeForceAdd": false
     },
     "locales": {
       "en": {
