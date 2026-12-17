@@ -376,6 +376,280 @@
                 "Mods/Howa_Type_64/client_textures.bundle",
                 "Mods/Howa_Type_64/client_assets.bundle"
             ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_textures.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_10inch_handguard.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_10inch_handguard_silver.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_10inch_midwest_handguard.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_12inch_handguard.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_12inch_handguard_silver.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_16inch_handguard.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_16inch_handguard_silver.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_300_11inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_300_12inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_300_16inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_300_6inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_300_9inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_556_11inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_556_12inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_556_16inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_556_6inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_556_9inch_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_556_muzzle.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_8inch_handguard.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_8inch_handguard_silver.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_charging_handle.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_gasblock.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_pistolgrip.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_receiver.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_receiver_silver.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/mcx_virtus_300blk_muzzle.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/weapon_sig_mcx_gen2_762x35_container.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/weapons/weapon_root_anim_fix.bundle",
+                "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+                "assets/systems/effects/heathaze/defaultheathaze.bundle",
+                "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+                "assets/content/audio/weapons/generic",
+                "assets/content/audio/blendoptions/assets.bundle",
+                "assets/content/weapons/additional_hands/client_assets.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MCX_Gen2/weapon_sig_mcx_gen2_556x45_container.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/weapons/weapon_root_anim_fix.bundle",
+                "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+                "assets/systems/effects/heathaze/defaultheathaze.bundle",
+                "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+                "assets/content/audio/weapons/generic",
+                "assets/content/audio/blendoptions/assets.bundle",
+                "assets/content/weapons/additional_hands/client_assets.bundle",
+                "Mods/MCX_Gen2/mcx_virtus_textures.bundle"
+            ]
         }
     ]
 }

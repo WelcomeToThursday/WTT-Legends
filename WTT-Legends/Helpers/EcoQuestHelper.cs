@@ -18,6 +18,8 @@ namespace WTTLegends.Helpers
         
         //rifles 
         private const string HOWA_TYPE_64 = "67f757e26cf3bc1bfc968982";
+        private const string MCX_VIRTUS = "6b212674aabebf52bc8a6210";
+        private const string MCX_VIRTUS_556 = "6b244d284714694dd6e40b3e";
         
         //rifles 
         private const string BENELLI_M4 = "6b0c81f0d37457785ac9bfaa";
@@ -33,7 +35,7 @@ namespace WTTLegends.Helpers
             
             // District Patrol (64e7b9bffd30422ed03dad38)
             questHelper.AddWeaponsToKillCondition(quests, "64e7b9bffd30422ed03dad38", [
-                HOWA_TYPE_64
+                HOWA_TYPE_64, MCX_VIRTUS, MCX_VIRTUS_556
             ]);
             
             // // Silent Caliber (5c0bc91486f7746ab41857a2)

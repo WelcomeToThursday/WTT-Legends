@@ -511,6 +511,7 @@
         "path": "Mods/AWM/awm_338_stock.bundle",
         "rcid": ""
     },
+    "SizeReduceRight": 1,
     "ExtraSizeDown": 0,
     "ExtraSizeLeft": 1,
     "Weight": 0.85,
