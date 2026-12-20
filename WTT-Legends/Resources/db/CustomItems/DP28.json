@@ -1,0 +1,830 @@
+{
+  "fe98d19c67d726391eaf7a01": {
+    "itemTplToClone": "5ea03f7400685063ec28bfa8",
+    "parentId": "5447bed64bdc2d97278b4568",
+    "handbookParentId": "5b5f79a486f77409407a7f94",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/DP28/weapon_dp28_container.bundle",
+        "rcid": ""
+      },
+      "weapFireType": [
+        "fullauto"
+      ],
+      "Height": 2,
+      "Width": 6,
+      "Weight": 6.72,
+      "RepairCost": 420,
+      "defAmmo": "59e77a2386f7742ee578960a",
+      "ammoCaliber": "Caliber762x54R",
+      "RecoilForceUp": 129,
+      "RecoilForceBack": 482,
+      "RecoilAngle": 90,
+      "RecolDispersion": 15,
+      "bFirerate": 550,
+      "Ergonomics": 25,
+      "Velocity": 9,
+      "bEffDist": 450,
+      "bHearDist": 90,
+      "RecoilCamera": 0.065,
+      "CenterOfImpact": 0.041,
+      "AimPlane": 0.25,
+      "CameraSnap": 3,
+      "IronSightRange": 100,
+      "defMagType": "60d07d63bf9912822edc1821",
+      "AllowFeed": false,
+      "AllowJam": false,
+      "AllowMisfire": false,
+      "AllowOverheat": true,
+      "AllowSlide": false,
+      "BaseMalfunctionChance": 0.18975,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeForceAdd": false,
+      "DeviationCurve": 1.35,
+      "DeviationMax": 23,
+      "HeatFactorGun": 0.94,
+      "HeatFactorByShot": 1.2,
+      "CoolFactorGun": 3.168,
+      "CoolFactorGunMods": 0.97,
+      "DurabilityBurnRatio": 1.15,
+      "OperatingResource": 9000,
+      "Durability": 95,
+      "MaxDurability": 100,
+      "Chambers": [],
+      "Slots": [
+        {
+          "_name": "mod_stock",
+          "_id": "4aadf39efe8da8042f708582",
+          "_parent": "fe98d19c67d726391eaf7a01",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "f83d050ce095b78e071f6e6a"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "565a0388065359d548958eda",
+          "_parent": "fe98d19c67d726391eaf7a01",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "60d07d63bf9912822edc1821"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        },
+        {
+          "_id": "cd79ba1a55b6ededa068656a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "fe98d19c67d726391eaf7a01",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "db82c557fa3f517980c9dd03",
+                  "6b27e1c35f5fff5879634aee"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "cd79ba1a55b6ededa068656a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "fe98d19c67d726391eaf7a01",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b27e2945f5fff5879634af2"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "00fa52773ca54bd2e835babf",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_bipod",
+          "_parent": "fe98d19c67d726391eaf7a01",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "9da203543cc059e8238169ad"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "RecoilStableIndexShot": 5,
+      "RecoilStableAngleIncreaseStep": 2.5,
+      "RecoilCategoryMultiplierHandRotation": 0.19,
+      "RecoilDampingHandRotation": 0.87,
+      "RecoilReturnPathDampingHandRotation": 0.5,
+      "RecoilReturnPathOffsetHandRotation": 0.015,
+      "RecoilReturnSpeedHandRotation": 1.8
+    },
+    "locales": {
+      "en": {
+        "name": "Degtyaryov machine gun \"DP-27\"",
+        "shortName": "DP-27",
+        "description": "The Degtyaryov machine gun (Russian: Пулемёт Дегтярёва Пехотный (ПДП), romanized: Pulemyot Degtyaryova Pekhotny (PDP), lit. 'Degtyarev Infantry Machinegun' or DP-27/DP-28 is a light machine gun chambered in the 7.62×54mmR cartridge that was primarily used by the Soviet Union, with service trials starting in 1927, followed by general deployment in 1928"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 88000,
+    "handbookPriceRoubles": 54000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "masteries": true,
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6b269d179bccd74a08b067b9",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "DP28",
+        "_parent": "6b269d179bccd74a08b067ba",
+        "_items": [
+          {
+            "_id": "6b269d179bccd74a08b067ba",
+            "_tpl": "fe98d19c67d726391eaf7a01",
+            "upd": {
+              "Repairable": {
+                "Durability": 95,
+                "MaxDurability": 95
+              },
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "6b269d169bccd74a08b06767",
+            "_tpl": "f83d050ce095b78e071f6e6a",
+            "parentId": "6b269d179bccd74a08b067ba",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "6b269d169bccd74a08b06768",
+            "_tpl": "60d07d63bf9912822edc1821",
+            "parentId": "6b269d179bccd74a08b067ba",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "6b269d169bccd74a08b06769",
+            "_tpl": "db82c557fa3f517980c9dd03",
+            "parentId": "6b269d179bccd74a08b067ba",
+            "slotId": "mod_sight_rear"
+          },
+          {
+            "_id": "6b269d169bccd74a08b0676a",
+            "_tpl": "9da203543cc059e8238169ad",
+            "parentId": "6b269d179bccd74a08b067ba",
+            "slotId": "mod_bipod"
+          }
+        ],
+        "_encyclopedia": "fe98d19c67d726391eaf7a01"
+      }
+    ],
+    "traders": {
+      "MECHANIC": {
+        "85bbbbd5b3bc6bf042d263a1": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 480,
+              "_tpl": "MONEY_EUROS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Level2": 150,
+        "Level3": 200,
+        "Name": "DP-28",
+        "Templates": [
+          "fe98d19c67d726391eaf7a01"
+        ]
+      }
+    ]
+  },
+  "f83d050ce095b78e071f6e6a": {
+    "itemTplToClone": "5ea03e9400685063ec28bfa4",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/DP28/dp28_stock.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeRight": 1,
+      "Ergonomics": 15,
+      "Recoil": -20,
+      "Weight": 1.12,
+      "Width": 2,
+      "Height": 1,
+      "ExtraSizeForceAdd": false,
+      "SizeReduceRight": 0
+    },
+    "locales": {
+      "en": {
+        "name": "DP-27 Wooden Stock",
+        "shortName": "DP-27 Wood",
+        "description": "A wooden stock made for the DP-27."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_stock"
+    ],
+    "fleaPriceRoubles": 13500,
+    "handbookPriceRoubles": 4500,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "MECHANIC": {
+        "a2dddcc29c95cae482bddd23": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 45,
+              "_tpl": "MONEY_EUROS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": []
+  },
+  "60d07d63bf9912822edc1821": {
+    "itemTplToClone": "5926c3b286f774640d189b6b",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/DP28/dp28_mag.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeDown": 0,
+      "Cartridges": [
+        {
+          "_name": "cartridges",
+          "_id": "ca5d94b22e33d75819955ade",
+          "_parent": "60d07d63bf9912822edc1821",
+          "_max_count": 47,
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5e023d34e8a400319a28ed44",
+                  "5e023d48186a883be655e551",
+                  "5e023cf8186a883be655e54f",
+                  "59e77a2386f7742ee578960a",
+                  "5887431f2459777e1612938f",
+                  "560d61e84bdc2da74d8b4571"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "MalfunctionChance": 0.02,
+      "Weight": 1.6,
+      "Width": 2,
+      "Height": 2,
+      "ExtraSizeUp": 0,
+      "Ergonomics": -18,
+      "Recoil": 0,
+      "IsAnimated": true
+    },
+    "locales": {
+      "en": {
+        "name": "DP-27 7.62x54R 47-round pan magazine",
+        "shortName": "DP-27 47rnd",
+        "description": "A 47-round pan magazine for the DP-27 light machine gun, chambered in 7.62x54mmR."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "fleaPriceRoubles": 18500,
+    "handbookPriceRoubles": 12500,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "MECHANIC": {
+        "cfa4dc689a36e0f1fc7305f8": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 115,
+              "_tpl": "MONEY_EUROS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": []
+  },
+  "db82c557fa3f517980c9dd03": {
+    "itemTplToClone": "5649b0544bdc2d1b2b8b458a",
+    "parentId": "55818ac54bdc2d5b648b456e",
+    "handbookParentId": "5b5f746686f77447ec5d7708",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/DP28/dp28_rear_sight.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "CalibrationDistances": [
+        [
+          100
+        ]
+      ],
+      "Weight": 0.025,
+      "Ergonomics": 0,
+      "Recoil": 0,
+      "Accuracy": 0
+    },
+    "locales": {
+      "en": {
+        "name": "DP-27 Rear sight",
+        "shortName": "DP-27 RS",
+        "description": "Rear sight for the DP-27."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_sight_rear"
+    ],
+    "fleaPriceRoubles": 750,
+    "handbookPriceRoubles": 580,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "MECHANIC": {
+        "18648e0934fb3565f143e5b1": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 6,
+              "_tpl": "MONEY_EUROS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": []
+  },
+  "6b27e1c35f5fff5879634aee": {
+    "itemTplToClone": "5649d9a14bdc2d79388b4580",
+    "parentId": "55818ac54bdc2d5b648b456e",
+    "handbookParentId": "5b5f746686f77447ec5d7708",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/DP28/dp28_railed_rear.bundle",
+        "rcid": ""
+      },
+    "Slots": [
+      {
+        "_id": "5649daed4bdc2d3b4c8b457f",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_scope",
+        "_parent": "5649d9a14bdc2d79388b4580",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "584984812459776a704a82a6",
+                "570fd721d2720bc5458b4596",
+                "57ae0171245977343c27bfcf",
+                "58d39d3d86f77445bb794ae7",
+                "616554fe50224f204c1da2aa",
+                "5c7d55f52e221644f31bff6a",
+                "616584766ef05c2ce828ef57",
+                "615d8d878004cc50514c3233",
+                "577d128124597739d65d0e56",
+                "58d2664f86f7747fec5834f6",
+                "5b31163c5acfc400153b71cb",
+                "5a33b652c4a28232996e407c",
+                "5a33b2c9c4a282000c5a9511",
+                "6478641c19d732620e045e17"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      }
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "DP-27 Rear sight",
+        "shortName": "DP-27 RS",
+        "description": "Rear sight for the DP-27."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_sight_rear"
+    ],
+    "fleaPriceRoubles": 750,
+    "handbookPriceRoubles": 580,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "MECHANIC": {
+        "6b27e1c35f5fff5879634aef": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 6,
+              "_tpl": "MONEY_EUROS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": []
+  },
+  "6b27e2945f5fff5879634af2": {
+    "itemTplToClone": "5efaf417aeb21837e749c7f2",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/DP28/dp28_bottom_handguard.bundle",
+        "rcid": ""
+      },
+    "ConflictingItems": [
+      "9da203543cc059e8238169ad"
+    ],
+    "Slots": [
+      {
+        "_id": "5efaf417aeb21837e749c7f4",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_foregrip",
+        "_parent": "5efaf417aeb21837e749c7f2",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5c7fc87d2e221644f31c0298",
+                "5cda9bcfd7f00c0c0b53e900",
+                "59f8a37386f7747af3328f06",
+                "619386379fb0c665d5490dbe",
+                "5c87ca002e221600114cb150",
+                "588226d124597767ad33f787",
+                "588226dd24597767ad33f789",
+                "588226e62459776e3e094af7",
+                "588226ef24597767af46e39c",
+                "59fc48e086f77463b1118392",
+                "5fce0cf655375d18a253eff0",
+                "5cf4fb76d7f00c065703d3ac",
+                "5b057b4f5acfc4771e1bd3e9",
+                "5c791e872e2216001219c40a",
+                "558032614bdc2de7118b4585",
+                "58c157be86f77403c74b2bb6",
+                "58c157c886f774032749fb06",
+                "5f6340d3ca442212f4047eb2",
+                "591af28e86f77414a27a9e1d",
+                "5c1cd46f2e22164bef5cfedb",
+                "5c1bc4812e22164bef5cfde7",
+                "5c1bc5612e221602b5429350",
+                "5c1bc5af2e221602b412949b",
+                "5c1bc5fb2e221602b1779b32",
+                "5c1bc7432e221602b412949d",
+                "5c1bc7752e221602b1779b34",
+                "64806bdd26c80811d408d37a",
+                "64807a29e5ffe165600abc97",
+                "648067db042be0705c0b3009",
+                "65169d5b30425317755f8e25",
+                "655df24fdf80b12750626d0a",
+                "655dccfdbdcc6b5df71382b6",
+                "661e52e29c8b4dadef008577",
+                "661e53149c8b4dadef008579",
+                "661e52415be02310ed07a07a",
+                "661e52b5b099f32c28003586"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "5efaf417aeb21837e749c7f6",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_mount_001",
+        "_parent": "5efaf417aeb21837e749c7f2",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5a800961159bd4315e3a1657",
+                "57fd23e32459772d0805bcf1",
+                "544909bb4bdc2d6f028b4577",
+                "5d10b49bd7ad1a1a560708b0",
+                "5c06595c0db834001a66af6c",
+                "5cc9c20cd7f00c001336c65d",
+                "5d2369418abbc306c62e0c80",
+                "5b07dd285acfc4001754240d",
+                "56def37dd2720bec348b456a",
+                "5a7b483fe899ef0016170d15",
+                "61605d88ffa6e502ac5e7eeb",
+                "5a5f1ce64f39f90b401987bc",
+                "560d657b4bdc2da74d8b4572",
+                "5b3a337e5acfc4704b4a19a0",
+                "5c5952732e2216398b5abda2",
+                "57d17e212459775a1179a0f5",
+                "6267c6396b642f77f56f5c1c",
+                "6272370ee4013c5d7e31f418",
+                "6272379924e29f06af4d5ecb",
+                "626becf9582c3e319310b837",
+                "644a3df63b0b6f03e101e065",
+                "646f6322f43d0c5d62063715"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "5efafe76a2f64932a722aa74",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_mount_000",
+        "_parent": "5efaf417aeb21837e749c7f2",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5a800961159bd4315e3a1657",
+                "57fd23e32459772d0805bcf1",
+                "544909bb4bdc2d6f028b4577",
+                "5c06595c0db834001a66af6c",
+                "5cc9c20cd7f00c001336c65d",
+                "5d2369418abbc306c62e0c80",
+                "5b07dd285acfc4001754240d",
+                "56def37dd2720bec348b456a",
+                "5a7b483fe899ef0016170d15",
+                "61605d88ffa6e502ac5e7eeb",
+                "5a5f1ce64f39f90b401987bc",
+                "560d657b4bdc2da74d8b4572",
+                "5b3a337e5acfc4704b4a19a0",
+                "5c5952732e2216398b5abda2",
+                "57d17e212459775a1179a0f5",
+                "6267c6396b642f77f56f5c1c",
+                "6272370ee4013c5d7e31f418",
+                "6272379924e29f06af4d5ecb",
+                "626becf9582c3e319310b837",
+                "644a3df63b0b6f03e101e065",
+                "646f6322f43d0c5d62063715"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      }
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "AK Zenit B-30 handguard held with zip ties",
+        "shortName": "AK Zenit B-30",
+        "description": "The all-milled B-30 handguard is made of D16T aluminum alloy with a black coating, it is intended for installing on the AK assault rifle series 103, 104, 105, 74S, 74M, AKM, AKMS in the standard place of the handguard. held together by some zip ties found at the local IDEA store."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_handguard"
+    ],
+    "fleaPriceRoubles": 2000,
+    "handbookPriceRoubles": 2000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 1
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PRAPOR": {
+        "6b27e2945f5fff5879634af3": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 2000,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "9da203543cc059e8238169ad": {
+    "itemTplToClone": "56ea8222d2720b69698b4567",
+    "parentId": "55818afb4bdc2dde698b456d",
+    "handbookParentId": "5b5f71c186f77409407a7ec0",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/DP28/dp28_bipod.bundle",
+        "rcid": ""
+      },
+    "ConflictingItems": [
+      "6b27e2945f5fff5879634af2"
+    ],
+      "Weight": 0.535,
+      "Ergonomics": -8,
+      "Recoil": 0,
+      "BipodRecoilMultiplier": 0.2,
+      "Width": 2,
+      "Height": 1
+    },
+    "locales": {
+      "en": {
+        "name": "DP-27 bipod",
+        "shortName": "DP-27",
+        "description": "A bipod for the DP-27 light machine gun"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_bipod"
+    ],
+    "fleaPriceRoubles": 8600,
+    "handbookPriceRoubles": 4100,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 23
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PRAPOR": {
+        "97dca38b2818bee01137445e": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 5600,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
