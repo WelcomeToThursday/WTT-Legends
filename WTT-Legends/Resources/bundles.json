@@ -404,6 +404,15 @@
             ]
         },
         {
+            "key": "Mods/DT29/dt29_rail_scope.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/AWM/awm_338_barrel_mount.bundle"
+            ]
+        },
+        {
             "key": "Mods/DT29/dt29_mag.bundle",
             "dependencyKeys": [
                 "shaders",
@@ -419,6 +428,15 @@
                 "cubemaps",
                 "assets/commonassets/physics/physicsmaterials.bundle",
                 "Mods/DT29/dt29_tex.bundle"
+            ]
+        },
+        {
+            "key": "Mods/DT29/dt29_grip.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/items/mods/barrels/barrel_pkm_zid_std_658mm_762x54r.bundle"
             ]
         },
         {
