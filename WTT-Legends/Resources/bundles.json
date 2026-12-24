@@ -291,12 +291,31 @@
             ]
         },
         {
+            "key": "Mods/DP28/dp28_christmas_tex.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle"
+            ]
+        },
+        {
             "key": "Mods/DP28/dp28_mag.bundle",
             "dependencyKeys": [
                 "shaders",
                 "cubemaps",
                 "assets/commonassets/physics/physicsmaterials.bundle",
                 "Mods/DP28/dp28_tex.bundle"
+            ]
+        },
+        {
+            "key": "Mods/DP28/dp28_christmas_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/items/barter/item_barter_other_salad_box/item_barter_other_salad_box.bundle",
+                "assets/content/weapons/usable_items/item_food_beefstew/item_food_beefstew_loot.bundle",
+                "assets/content/weapons/usable_items/item_alcohol_moonshine/item_alcohol_moonshine_loot.bundle"
             ]
         },
         {
@@ -309,6 +328,15 @@
             ]
         },
         {
+            "key": "Mods/DP28/dp28_rear_sight_christmas.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/DP28/dp28_christmas_tex.bundle"
+            ]
+        },
+        {
             "key": "Mods/DP28/dp28_stock.bundle",
             "dependencyKeys": [
                 "shaders",
@@ -318,12 +346,30 @@
             ]
         },
         {
+            "key": "Mods/DP28/dp28_stock_christmas.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/DP28/dp28_christmas_tex.bundle"
+            ]
+        },
+        {
             "key": "Mods/DP28/dp28_bipod.bundle",
             "dependencyKeys": [
                 "shaders",
                 "cubemaps",
                 "assets/commonassets/physics/physicsmaterials.bundle",
                 "Mods/DP28/dp28_tex.bundle"
+            ]
+        },
+        {
+            "key": "Mods/DP28/dp28_bipod_christmas.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/DP28/dp28_christmas_tex.bundle"
             ]
         },
         {
@@ -358,7 +404,24 @@
                 "assets/content/audio/weapons/generic",
                 "assets/content/audio/blendoptions/assets.bundle",
                 "assets/content/weapons/additional_hands/client_assets.bundle",
-                "Mods/DP28/dp28_tex.bundle"
+                "Mods/DP28/dp28_tex.bundle",
+                "assets/content/items/equipment/backpack_mystery_ranch_terraframe/item_equipment_backpack_mystery_ranch_terraframe_xmass.bundle"
+            ]
+        },
+        {
+            "key": "Mods/DP28/weapon_dp28_christmas_container.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/weapons/weapon_root_anim_fix.bundle",
+                "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+                "assets/systems/effects/heathaze/defaultheathaze.bundle",
+                "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+                "assets/content/audio/weapons/generic",
+                "assets/content/audio/blendoptions/assets.bundle",
+                "assets/content/weapons/additional_hands/client_assets.bundle",
+                "Mods/DP28/dp28_christmas_tex.bundle"
             ]
         },
         {

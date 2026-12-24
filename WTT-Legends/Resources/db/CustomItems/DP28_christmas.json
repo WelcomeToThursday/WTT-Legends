@@ -1,0 +1,489 @@
+{
+  "6b2d11a3aa598e217c43966d": {
+    "itemTplToClone": "5ea03f7400685063ec28bfa8",
+    "parentId": "5447bed64bdc2d97278b4568",
+    "handbookParentId": "5b5f79a486f77409407a7f94",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/DP28/weapon_dp28_christmas_container.bundle",
+        "rcid": ""
+      },
+      "weapFireType": [
+        "fullauto"
+      ],
+      "Height": 2,
+      "Width": 6,
+      "Weight": 6.72,
+      "RepairCost": 420,
+      "defAmmo": "59e77a2386f7742ee578960a",
+      "ammoCaliber": "Caliber762x54R",
+      "RecoilForceUp": 129,
+      "RecoilForceBack": 482,
+      "RecoilAngle": 90,
+      "RecolDispersion": 15,
+      "bFirerate": 550,
+      "Ergonomics": 25,
+      "Velocity": 9,
+      "bEffDist": 450,
+      "bHearDist": 90,
+      "RecoilCamera": 0.065,
+      "CenterOfImpact": 0.041,
+      "AimPlane": 0.25,
+      "CameraSnap": 3,
+      "IronSightRange": 100,
+      "defMagType": "6b2d11b7aa598e217c43966f",
+      "AllowFeed": false,
+      "AllowJam": false,
+      "AllowMisfire": false,
+      "AllowOverheat": true,
+      "AllowSlide": false,
+      "BaseMalfunctionChance": 0.18975,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeForceAdd": false,
+      "DeviationCurve": 1.35,
+      "DeviationMax": 23,
+      "HeatFactorGun": 0.94,
+      "HeatFactorByShot": 1.2,
+      "CoolFactorGun": 3.168,
+      "CoolFactorGunMods": 0.97,
+      "DurabilityBurnRatio": 1.15,
+      "OperatingResource": 9000,
+      "Durability": 95,
+      "MaxDurability": 100,
+      "Chambers": [],
+      "Slots": [
+        {
+          "_name": "mod_stock",
+          "_id": "f38cae9ebdf75412b2abcf12",
+          "_parent": "6b2d11a3aa598e217c43966d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b2d11a3aa598e217c43966b"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "31255b37c1f157b5a8285e3b",
+          "_parent": "6b2d11a3aa598e217c43966d",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "6b2d11b7aa598e217c43966f"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        },
+        {
+          "_id": "a1219a893694a4c069913c24",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "6b2d11a3aa598e217c43966d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b2d11b7aa598e217c439671",
+                  "6b27e1c35f5fff5879634aee"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "9dbaee44580cd222f11d1269",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "6b2d11a3aa598e217c43966d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b27e2945f5fff5879634af2"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "44b0e275e325b92d2278c7ac",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_bipod",
+          "_parent": "6b2d11a3aa598e217c43966d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b2d11f5aa598e217c439673"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "RecoilStableIndexShot": 5,
+      "RecoilStableAngleIncreaseStep": 2.5,
+      "RecoilCategoryMultiplierHandRotation": 0.19,
+      "RecoilDampingHandRotation": 0.87,
+      "RecoilReturnPathDampingHandRotation": 0.5,
+      "RecoilReturnPathOffsetHandRotation": 0.015,
+      "RecoilReturnSpeedHandRotation": 1.8
+    },
+    "locales": {
+      "en": {
+        "name": "Degtyaryov machine gun \"DP-27\" (Christmas Edition)",
+        "shortName": "DP-27",
+        "description": "The Degtyaryov machine gun (Russian: Пулемёт Дегтярёва Пехотный (ПДП), romanized: Pulemyot Degtyaryova Pekhotny (PDP), lit. 'Degtyarev Infantry Machinegun' or DP-27/DP-28 is a light machine gun chambered in the 7.62×54mmR cartridge that was primarily used by the Soviet Union, with service trials starting in 1927, followed by general deployment in 1928"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 88000,
+    "handbookPriceRoubles": 54000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "masteries": true,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "MECHANIC": {
+        "6b2d11a3aa598e217c43966c": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 480,
+              "_tpl": "MONEY_EUROS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Level2": 150,
+        "Level3": 200,
+        "Name": "DP-28",
+        "Templates": [
+          "6b2d11a3aa598e217c43966d"
+        ]
+      }
+    ]
+  },
+  "6b2d11a3aa598e217c43966b": {
+    "itemTplToClone": "5ea03e9400685063ec28bfa4",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/DP28/dp28_stock_christmas.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeRight": 1,
+      "Ergonomics": 15,
+      "Recoil": -20,
+      "Weight": 1.12,
+      "Width": 2,
+      "Height": 1,
+      "ExtraSizeForceAdd": false,
+      "SizeReduceRight": 0
+    },
+    "locales": {
+      "en": {
+        "name": "DP-27 Wooden Stock (Christmas Edition)",
+        "shortName": "DP-27 Wood",
+        "description": "A wooden stock made for the DP-27."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_stock"
+    ],
+    "fleaPriceRoubles": 13500,
+    "handbookPriceRoubles": 4500,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "MECHANIC": {
+        "6b2d11a3aa598e217c43966e": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 45,
+              "_tpl": "MONEY_EUROS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": []
+  },
+  "6b2d11b7aa598e217c43966f": {
+    "itemTplToClone": "5926c3b286f774640d189b6b",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/DP28/dp28_christmas_mag.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeDown": 0,
+      "Cartridges": [
+        {
+          "_name": "cartridges",
+          "_id": "c1b8194d6bcd15a0c7ed0b84",
+          "_parent": "6b2d11b7aa598e217c43966f",
+          "_max_count": 60,
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5e023d34e8a400319a28ed44",
+                  "5e023d48186a883be655e551",
+                  "5e023cf8186a883be655e54f",
+                  "59e77a2386f7742ee578960a",
+                  "5887431f2459777e1612938f",
+                  "560d61e84bdc2da74d8b4571"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "MalfunctionChance": 0.02,
+      "Weight": 2.85,
+      "Width": 2,
+      "Height": 2,
+      "ExtraSizeUp": 1,
+      "Ergonomics": -24,
+      "Recoil": 0,
+      "IsAnimated": true
+    },
+    "locales": {
+      "en": {
+        "name": "DP-27 7.62x54R 60-round Christmas dinner",
+        "shortName": "Xmas 60rnd",
+        "description": "A Christmas dinner for hungry Scavs. Beef stew, salad, a baguette and a bottle of moonshine, all served on a 60-round plate. Try not to spill it."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "fleaPriceRoubles": 32500,
+    "handbookPriceRoubles": 18500,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "MECHANIC": {
+        "6b2d11b7aa598e217c439670": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 165,
+              "_tpl": "MONEY_EUROS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": []
+  },
+  "6b2d11b7aa598e217c439671": {
+    "itemTplToClone": "5649b0544bdc2d1b2b8b458a",
+    "parentId": "55818ac54bdc2d5b648b456e",
+    "handbookParentId": "5b5f746686f77447ec5d7708",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/DP28/dp28_rear_sight_christmas.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "CalibrationDistances": [
+        [
+          100
+        ]
+      ],
+      "Weight": 0.025,
+      "Ergonomics": 0,
+      "Recoil": 0,
+      "Accuracy": 0
+    },
+    "locales": {
+      "en": {
+        "name": "DP-27 Rear sight (Christmas Edition)",
+        "shortName": "DP-27 RS",
+        "description": "Rear sight for the DP-27."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_sight_rear"
+    ],
+    "fleaPriceRoubles": 750,
+    "handbookPriceRoubles": 580,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "MECHANIC": {
+        "6b2d11b7aa598e217c439672": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 6,
+              "_tpl": "MONEY_EUROS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": []
+  },
+  "6b2d11f5aa598e217c439673": {
+    "itemTplToClone": "56ea8222d2720b69698b4567",
+    "parentId": "55818afb4bdc2dde698b456d",
+    "handbookParentId": "5b5f71c186f77409407a7ec0",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/DP28/dp28_bipod_christmas.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.535,
+      "Ergonomics": -8,
+      "Recoil": 0,
+      "BipodRecoilMultiplier": 0.2,
+      "Width": 2,
+      "Height": 1,
+      "ConflictingItems": [
+        "6b27e2945f5fff5879634af2"
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "DP-27 bipod (Christmas Edition)",
+        "shortName": "DP-27",
+        "description": "A bipod for the DP-27 light machine gun"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_bipod"
+    ],
+    "fleaPriceRoubles": 8600,
+    "handbookPriceRoubles": 4100,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 23
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PRAPOR": {
+        "6b2d11f5aa598e217c439674": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 5600,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
