@@ -167,13 +167,67 @@
     "modSlot": [],
     "fleaPriceRoubles": 88000,
     "handbookPriceRoubles": 54000,
-    "addtoTraders": true,
+    "addtoTraders": false,
     "addtoBots": false,
     "addtoStaticLootContainers": false,
     "staticLootContainers": [],
     "masteries": true,
-    "addWeaponPreset": false,
-    "weaponPresets": [],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6b2d3e6db86ff865287f99d6",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "DP27 christmas",
+        "_parent": "6b2d3e6db86ff865287f99d7",
+        "_items": [
+          {
+            "_id": "6b2d3e6db86ff865287f99d7",
+            "_tpl": "6b2d11a3aa598e217c43966d",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "6b2d3e6ab86ff865287f9976",
+            "_tpl": "6b2d11a3aa598e217c43966b",
+            "parentId": "6b2d3e6db86ff865287f99d7",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "6b2d3e6ab86ff865287f9977",
+            "_tpl": "6b2d11b7aa598e217c43966f",
+            "parentId": "6b2d3e6db86ff865287f99d7",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "6b2d3e6ab86ff865287f9978",
+            "_tpl": "6b2d11b7aa598e217c439671",
+            "parentId": "6b2d3e6db86ff865287f99d7",
+            "slotId": "mod_sight_rear",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          }
+        ],
+        "_encyclopedia": "6b2d11a3aa598e217c43966d"
+      }
+    ],
     "traders": {
       "MECHANIC": {
         "6b2d11a3aa598e217c43966c": {

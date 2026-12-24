@@ -404,8 +404,7 @@
                 "assets/content/audio/weapons/generic",
                 "assets/content/audio/blendoptions/assets.bundle",
                 "assets/content/weapons/additional_hands/client_assets.bundle",
-                "Mods/DP28/dp28_tex.bundle",
-                "assets/content/items/equipment/backpack_mystery_ranch_terraframe/item_equipment_backpack_mystery_ranch_terraframe_xmass.bundle"
+                "Mods/DP28/dp28_tex.bundle"
             ]
         },
         {
@@ -421,7 +420,8 @@
                 "assets/content/audio/weapons/generic",
                 "assets/content/audio/blendoptions/assets.bundle",
                 "assets/content/weapons/additional_hands/client_assets.bundle",
-                "Mods/DP28/dp28_christmas_tex.bundle"
+                "Mods/DP28/dp28_christmas_tex.bundle",
+                "assets/content/items/equipment/backpack_mystery_ranch_terraframe/item_equipment_backpack_mystery_ranch_terraframe_xmass.bundle"
             ]
         },
         {

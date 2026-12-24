@@ -185,13 +185,73 @@
     "modSlot": [],
     "fleaPriceRoubles": 94000,
     "handbookPriceRoubles": 57000,
-    "addtoTraders": true,
+    "addtoTraders": false,
     "addtoBots": false,
     "addtoStaticLootContainers": false,
     "staticLootContainers": [],
     "masteries": true,
-    "addWeaponPreset": false,
-    "weaponPresets": [],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+        {
+          "_id": "6b2d40a62623f45d3c85946d",
+          "_type": "Preset",
+          "_changeWeaponName": false,
+          "_name": "DT29",
+          "_parent": "6b2d40a62623f45d3c85946e",
+          "_items": [
+            {
+              "_id": "6b2d40a62623f45d3c85946e",
+              "_tpl": "6b26fa590804ab7abb9910e8",
+              "upd": {
+                "Repairable": {
+                  "Durability": 100,
+                  "MaxDurability": 100
+                },
+                "FireMode": {
+                  "FireMode": "fullauto"
+                }
+              }
+            },
+            {
+              "_id": "6b2d40922623f45d3c859402",
+              "_tpl": "6b2703b20804ab7abb9910e9",
+              "parentId": "6b2d40a62623f45d3c85946e",
+              "slotId": "mod_stock"
+            },
+            {
+              "_id": "6b2d40922623f45d3c859403",
+              "_tpl": "6b2703b20804ab7abb9910eb",
+              "parentId": "6b2d40a62623f45d3c85946e",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "6b2d40922623f45d3c859404",
+              "_tpl": "6b27c2af5f5fff5879634aeb",
+              "parentId": "6b2d40a62623f45d3c85946e",
+              "slotId": "mod_bipod"
+            },
+            {
+              "_id": "6b2d40922623f45d3c859405",
+              "_tpl": "6b27c9325f5fff5879634aec",
+              "parentId": "6b2d40a62623f45d3c85946e",
+              "slotId": "mod_sight_rear",
+              "upd": {
+                "Sight": {
+                  "ScopesCurrentCalibPointIndexes": [
+                    0
+                  ],
+                  "ScopesSelectedModes": [
+                    0
+                  ],
+                  "SelectedScope": 0,
+                  "ScopeZoomValue": 0
+                }
+              }
+            }
+          ],
+          "_encyclopedia": "6b26fa590804ab7abb9910e8"
+        }
+    ],
     "traders": {
       "MECHANIC": {
         "6b26fa590804ab7abb9910e7": {

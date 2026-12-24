@@ -167,7 +167,7 @@
     "modSlot": [],
     "fleaPriceRoubles": 88000,
     "handbookPriceRoubles": 54000,
-    "addtoTraders": true,
+    "addtoTraders": false,
     "addtoBots": false,
     "addtoStaticLootContainers": false,
     "staticLootContainers": [],
@@ -186,8 +186,8 @@
             "_tpl": "fe98d19c67d726391eaf7a01",
             "upd": {
               "Repairable": {
-                "Durability": 95,
-                "MaxDurability": 95
+                "Durability": 100,
+                "MaxDurability": 100
               },
               "FireMode": {
                 "FireMode": "fullauto"
